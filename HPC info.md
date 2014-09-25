@@ -1,7 +1,7 @@
 Welcome to the temporalvar wiki! Schwing!
 
 # Notes on RC computing
-**Bob Freeman:** Good contact at Harvard 
+**Bob Freeman:** Good contact at Harvard, robertfreeman@g.harvard.edu
 
 **Gwenn Jacobs:** Contact at U Hawaii 
 

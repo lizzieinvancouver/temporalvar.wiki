@@ -5,5 +5,5 @@
 4. Review megadroughts progress
 
 Some figure questions from Lizzie:
-1. Work on my understanding of narrowing with non-stationarity
+1. Work on my understanding of narrowing of parameter space with non-stationarity
 2. Why is best tauI bimodal?

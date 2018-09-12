@@ -6,4 +6,6 @@
 
 Some figure questions from Lizzie:
 1. Work on my understanding of narrowing of parameter space with non-stationarity
-2. Why is best tauI bimodal?
+2. Why is best tauI bimodal? TWO IDEAS:
+(idea 1) If tauI==tauP it drives the other species extinct 
+(idea 2) If tauI==tauP then maybe that species uses up its seedbank

@@ -1,4 +1,9 @@
 # 12 October 2018 
+
+Why does coexistence space compress this with directional environmental change? ... Species have been filtered by current environment we are left with a set of species where R* and tracking trade-off .... then we directionally shift to a new environment ... so more FILTERING on top of filtering.
+
+In stationary period: we created space for stabilizing mechanisms .... as we directionally shift we lose stabilizing mechanisms, you're left with equalizing mechanisms.
+
 Instead of thinking of alpha and R* as two competitive axes; what if we think of alpha as temporal niche axis and R* as competitive dominance axis? So as you move away a 1:1 alpha species spread out in temporal niche space, so in time they are competing more with themselves (intraspecific) than with other species (interspecific) so you can get more competitive differences between species. 
 
 So in stationary, species only overlap so much. But in future, one species goes along with tauP and the species that was the competitive dominant has fewer and fewer good years. So what you're left with is species pairs that are super similar and thus taking a long time to go extinct. 

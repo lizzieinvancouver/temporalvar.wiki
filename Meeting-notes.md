@@ -5,6 +5,10 @@ All species that survive after stationary period do have a fundamental trade-off
 
 Considering who wins in 1 species exists after non-stat period: For the small wedges where sp1 or sp2 consistently wins, tracking advantage predicts whether sp1 or sp2 wins (those are cases where the tracking advantage is greater than the R* advantage) ... what about the rest of the cases? It could be cases where which one wins depends on initial conditions. So one that wins depends on higher Bfin to start.
 
+_Looking at taualpha.runs_alpha.tauIP2p.pdf..._
+
+Need to make more plots
+
 # 12 October 2018 
 
 Why does coexistence space compress this with directional environmental change? ... Species have been filtered by current environment we are left with a set of species where R* and tracking trade-off .... then we directionally shift to a new environment ... so more FILTERING on top of filtering.

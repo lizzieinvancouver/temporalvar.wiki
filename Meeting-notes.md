@@ -1,8 +1,9 @@
 # 18 October 2018
 _Looking at alphaRstar.runs_alpha.rstar2p.pdf...._
+
 All species that survive after stationary period do have a fundamental trade-off between alpha and R*
 
-Considering who wins in 1 species exists after non-stat period: For the small wedges where sp1 or sp2 consistently wins, tracking advantage predicts whether sp1 or sp2 wins
+Considering who wins in 1 species exists after non-stat period: For the small wedges where sp1 or sp2 consistently wins, tracking advantage predicts whether sp1 or sp2 wins (those are cases where the tracking advantage is greater than the R* advantage)
 
 # 12 October 2018 
 

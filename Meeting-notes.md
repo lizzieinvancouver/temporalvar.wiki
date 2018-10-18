@@ -1,3 +1,9 @@
+# 18 October 2018
+_Looking at alphaRstar.runs_alpha.rstar2p.pdf...._
+All species that survive after stationary period do have a fundamental trade-off between alpha and R*
+
+Considering who wins in 1 species exists after non-stat period: For the small wedges where sp1 or sp2 consistently wins, tracking advantage predicts whether sp1 or sp2 wins
+
 # 12 October 2018 
 
 Why does coexistence space compress this with directional environmental change? ... Species have been filtered by current environment we are left with a set of species where R* and tracking trade-off .... then we directionally shift to a new environment ... so more FILTERING on top of filtering.

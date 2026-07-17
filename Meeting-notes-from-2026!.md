@@ -19,4 +19,4 @@ Alternative musings... mostly by Lizzie that could be useful if the above idea T
 * Draw alpha, tauI, gmax and c from a distribution
 * Maybe: Draw alpha, gmax and c (no tauI) from a distribution 
 
-_For all of these could use a copula to make sure c trades-off with effective tauI (or effective germination) but brute force works fine probably also. _
+_For all of these could use a copula to make sure c trades-off with effective tauI (or effective germination) but brute force works fine probably also._

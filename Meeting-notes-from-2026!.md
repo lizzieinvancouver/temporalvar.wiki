@@ -1,3 +1,9 @@
+## 11 August 2026
+Lizzie and Megan and Victor met and reviewed issue [71](https://github.com/lizzieinvancouver/temporalvar/issues/71)... 
+
+We spent a while wondering WHY gmax does not matter, we think we should look at the diff in germination between the simulations (and number if any of 0 germination years says Lizzie) to try to understand this better. 
+
+
 ## 17 July 2026
 Lizzie and Megan met and reviewed issue [71](https://github.com/lizzieinvancouver/temporalvar/issues/71)... 
 

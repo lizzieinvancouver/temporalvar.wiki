@@ -3,6 +3,8 @@ Lizzie and Megan and Victor met and reviewed issue [71](https://github.com/lizzi
 
 We spent a while wondering WHY gmax does not matter, we think we should look at the diff in germination between the simulations (and number if any of 0 germination years says Lizzie) to try to understand this better. 
 
+We need some plots to convince us that in the special yellow area, the exotics burn out. Megan suggests we look at some runs in that area and plot remaining seedbank and germination over the time periods. 
+
 
 ## 17 July 2026
 Lizzie and Megan met and reviewed issue [71](https://github.com/lizzieinvancouver/temporalvar/issues/71)... 

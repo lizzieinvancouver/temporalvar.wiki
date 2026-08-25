@@ -1,3 +1,26 @@
+## 24 August 2026
+Lizzie and Megan met and reviewed issue [71](https://github.com/lizzieinvancouver/temporalvar/issues/71)... 
+
+Megan does not see exotic as flirting with extinction (in [first example](https://github.com/lizzieinvancouver/temporalvar/issues/71#issuecomment-5372641366)), she thinks it would have a been fine if we kept conditions the same (it is a case where native has an advantage and will stay at a higher abundance). 
+
+Megan loves the one here: https://github.com/lizzieinvancouver/temporalvar/issues/71#issuecomment-5392740183
+
+So! Natives have a competitive advantage; exotics succeed because they track the environment and germinate well, but that can become a liability during a significant drought period, because they can burn themselves out. 
+
+<img width="520" height="399" alt="meetwithmegan1" src="https://github.com/user-attachments/assets/4c0111b6-df39-40f1-957a-0931c5b484af" />
+
+Top circle makes sense, the exotic wins via its germination advantage, but what happens in the bottom right? They're identical (equalizing mechanism) ... NEXT screenshot 
+
+<img width="520" height="399" alt="meetwithmegan2" src="https://github.com/user-attachments/assets/d5baa744-6e93-4cef-a0c0-e1354f4b6df7" />
+
+... but I forget what we said here....
+
+Can we have [these plots](https://github.com/lizzieinvancouver/temporalvar/issues/71#issuecomment-5259331889) for end of first wet period? I think they are similar to above, but updated with new fixed gmax?
+
+How to pitch (to discuss more next time!)
+* Super bloom in California commentary, go on a walk with us! 
+* Or, we make it a research article and focus on the climate simulations as our angle so 'don't look too closely at the model!'
+
 ## 11 August 2026
 Lizzie and Megan and Victor met and reviewed issue [71](https://github.com/lizzieinvancouver/temporalvar/issues/71)... 
 

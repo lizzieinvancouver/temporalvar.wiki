@@ -9,7 +9,7 @@ So! Natives have a competitive advantage; exotics succeed because they track the
 
 <img width="520" height="399" alt="meetwithmegan1" src="https://github.com/user-attachments/assets/4c0111b6-df39-40f1-957a-0931c5b484af" />
 
-Top circle makes sense, the exotic wins via its germination advantage, but what happens in the bottom right? They're identical (equalizing mechanism) ... NEXT screenshot 
+Above: Top circle makes sense, the exotic wins via its germination advantage, but what happens in the bottom right? They're identical (equalizing mechanism) ... NEXT screenshot 
 
 <img width="520" height="399" alt="meetwithmegan2" src="https://github.com/user-attachments/assets/d5baa744-6e93-4cef-a0c0-e1354f4b6df7" />
 

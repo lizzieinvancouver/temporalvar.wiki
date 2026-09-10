@@ -1,3 +1,22 @@
+## 10 September 2026
+Victor, Lizzie and Megan and reviewed issue [71](https://github.com/lizzieinvancouver/temporalvar/issues/71) and discussed how to frame the paper. Some notes...
+
+* Megan asks: Is tracking the really important (she then talked herself into this: yes, it expands environments under which high germination occurs) 
+* ... but then tracking terminology is not helpful
+* should we replace alpha with mean germination? 
+* rename alpha: germination plasticity? Germinates under a wider range of climates (maybe?) 
+* seedbank survival is not germinating (good survivors are poor germinators) and overwintering (another component)
+
+### Paper angle:
+* germination and survival (inversely related)
+* invasive species are successful because they germinate under a wide range of conditions. Are there conditions under which that strategy becomes a detriment to its success with climate change? 
+	- extended periods where high germination leads to germination failure (seedbank failure) which is either persistent drought or long-mean shifts?
+	- colors of noise?
+
+### Next up ... 
+* Frame the paper! Then work on the plots.
+* Lizzie will draft an abstract and outline some points.  
+
 ## 24 August 2026
 Lizzie and Megan met and reviewed issue [71](https://github.com/lizzieinvancouver/temporalvar/issues/71)... 
 

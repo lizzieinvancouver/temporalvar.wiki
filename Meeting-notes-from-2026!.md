@@ -1,3 +1,15 @@
+## 22 October 2026
+Looking at issue #74...making sense of cool new plots!
+* Top right (case 1 end of wet): Why does exotic do worse with more tracking? We don't know ... we should find out! Does it germinate too much and get hammered. 
+* Middle left (case 2, end of dry) -- coexistence goes away with high tracking: When they are both tracking very well there is little effect of seed bank, it is mediated based on competition
+* So the best case for the native is case 1: where it goes rarely but in those years, most of it goes. From wet to dry it seems to move into its ideal climate...? (We want it to be worse for both.) 
+
+How often does $\tau_i$ overlap with $\tau_p$? Well, $\tau_p$ is independent of $R_0$ ... so, there you go. But does it matter where the $\tau_i$ is relative to $\tau_p$.
+
+Three similar outcomes with three different life-histories... but maybe we need to confirm the loss of coexistence is due to exotic burning out seedbank. Maybe check germination rate vs biomass produced (aka new seeds at end of season)? May also want to look at per germinant success! (And total seedbank? And/or percentage of seedbank germinating...) Is the native doing way better or just holding while the exotic declines? Let's find out!
+
+Could also look at full range of alpha.
+
 ## 10 September 2026
 Victor, Lizzie and Megan and reviewed issue [71](https://github.com/lizzieinvancouver/temporalvar/issues/71) and discussed how to frame the paper. Some notes...
 

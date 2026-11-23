@@ -1,3 +1,15 @@
+## 23 November 2026
+* Seedbank half life as emergent property of overwinter survival (kept constant) and germination rate: what is the seedbank half life of each species?
+* ...so we get the intersection of environment and germination as determining seedbank half-life
+
+We can plot and calculate seed half life! Calculate:(seeds this year * germination rate)... with a dash of survival on seeds this year -- one way the benefits of exotic life history can become detriment (but then we have to check the exotic can persist in wet environment).
+
+Then we discussed my (Lizzie) struggles with writing this and agreed that maybe I should track down data showing high germination rate of exotics vs natives... and just write up how this COULD become a disadvantage in a shifted climate (and we're moving into a time when the ability of the natives to have longer seedbanks is more important) .... Megan thinks this would be a hot piece if we write it up quick for the mega El Niño. 
+
+... or some examples! Megan has an algal example from Kaneohoe Bay (wee phase shift). Or a Stephen Jackson example ... but that is too long a timescale. 
+
+Megan found a cheatgrass example from Claude and a California one.... she will read the abstracts if they are real papers. 
+
 ## 22 October 2026
 Looking at issue #74...making sense of cool new plots!
 * Top right (case 1 end of wet): Why does exotic do worse with more tracking? We don't know ... we should find out! Does it germinate too much and get hammered. 
